@@ -1,4 +1,4 @@
 # my-ai-portfolio
-NAME : HASAN
+NAME : AADHAV S
 DEPT: 
 BRANCH: 
