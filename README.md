@@ -1,4 +1,2 @@
 # my-ai-portfolio
 NAME : AADHAV S
-DEPT: BIO-TECH
-BRANCH: BTECH
