@@ -34,6 +34,7 @@ Before prompt engineering, the model duped a huge response
 ## Change made
 we structured 
 ## Result after change
-Improved / No change / Worse
+Improved 
 
 ## Honest conclusion
+Photosynthesis is one of the most important processes on Earth because it provides food for plants, releases oxygen for living organisms, and supports life on our planet. Without photosynthesis, life as we know it would not be possible.
