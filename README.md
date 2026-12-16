@@ -1,7 +1,7 @@
 # my-ai-portfolio
 NAME : AADHAV S
 My AI Portfolio Generative AI 
-Name : AADHAV S Course : B-TECH BIOTECHNOLOGY 
+Course : B-TECH BIOTECHNOLOGY 
 Batch / Year : 2024-2028
 
 # About me
