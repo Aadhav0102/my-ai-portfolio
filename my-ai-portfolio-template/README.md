@@ -1,15 +1,14 @@
 # My AI Portfolio
 
-**Name:** 
-**Course:** Generative AI 
-**Batch / Year:** 
+**Name:AADHAV S** 
+**Course: B-TECH BIOTECHNOLOGY** Generative AI 
+**Batch / Year:2024-2028** 
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am a B.Tech Biotechnology student passionate about biotechnology, scientific innovation, and research. I enjoy learning new technologies and applying my knowledge to solve real-world problems.
 
 ## Skills I learned
-- 
-- 
+Skills:Generative AI, Prompt Engineering.
 
 ## My work
 | Day | Folder | What is inside |
